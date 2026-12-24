@@ -23,6 +23,8 @@ A paid freelance software development engagement gave me experience designing an
 
 My programming foundations are Python, Java and SQL. I use AI-assisted coding for implementation, define requirements, evaluate the results, and test workflows and edge cases. I especially enjoy exploring how data, reliability and usability fit together.
 
+**Continuous verification:** [LeadBot](https://github.com/isaachzh/leadbot/actions/workflows/verify.yml) · [QuickNote](https://github.com/isaachzh/QuickNote-local/actions/workflows/verify.yml) · [TradeLog](https://github.com/isaachzh/tradelog/actions/workflows/verify.yml) · [Gold Radar](https://github.com/isaachzh/gold-radar-local/actions/workflows/verify.yml). GitHub Actions runs the regression suites on pushes and pull requests to main; QuickNote and TradeLog also validate production builds.
+
 Latest local verification (24 December 2026): LeadBot's 6 tests, QuickNote's 12 tests, Gold Radar's 57 tests and TradeLog's feature checks passed. QuickNote and TradeLog also built successfully; QuickNote's native desktop hotkey and migration checks are still pending.
 
 Other work: [Z-Stocks](https://github.com/isaachzh/z-stocks) · [CRM Local](https://github.com/isaachzh/crm-local) · [Alt SS](https://github.com/isaachzh/alt-ss).
