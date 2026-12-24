@@ -1,6 +1,6 @@
 # Hi, I'm Isaac Hen Zhi Heng
 
-I'm an ICT diploma student specialising in **Software Engineering at Asia Pacific University (APU)**. I enjoy building software that removes friction from real workflows: turning unstructured information into useful data, automating repetitive tasks, and making local applications reliable even when the connection fails.
+I'm an ICT diploma student specialising in **Software Engineering at Asia Pacific University (APU)**. I enjoy building software that removes friction from real workflow, automating repetitive tasks and making local applications reliable even when the connection fails.
 
 I'm particularly interested in **fintech, backend development and automation**. I'm looking for a 12-week software engineering internship starting **15 March 2027**, where I can learn from an engineering team and contribute to software that people actually use.
 
